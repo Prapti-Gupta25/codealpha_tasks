@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">CodeAlpha Projects</string>
+    <string name="title_flashcards">Flashcard Quiz</string>
+    <string name="title_quotes">Quotes</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Premium Dark/Violet Palette -->
+    <color name="bg_dark">#12121A</color>
+    <color name="bg_card_dark">#1E1E2C</color>
+    <color name="primary">#6366F1</color> <!-- Indigo -->
+    <color name="primary_variant">#4F46E5</color>
+    <color name="secondary">#A855F7</color> <!-- Purple -->
+    <color name="accent">#EC4899</color> <!-- Pink -->
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#F8FAFC</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_muted">#64748B</color>
+
+    <color name="card_front_bg">#1E293B</color>
+    <color name="card_back_bg">#312E81</color>
+</resources>
