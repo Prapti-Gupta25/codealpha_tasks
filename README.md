@@ -20,17 +20,3 @@ Platform: Native Android (Android SDK 24 to 34)
 Language: Java 8 (JDK 17 target compatibility)
 UI Framework: Material Design 3 (Material3 Theme components)
 Database: SQLite (built-in relational local storage)
-🚀 How to Run the Project Locally
-Clone the Repository:
-bash
-
-git clone https://github.com/YOUR_USERNAME/CodeAlpha_Projects.git
-Open in Android Studio:
-Launch Android Studio.
-Click File -> Open and navigate to the cloned project folder.
-Build the Project:
-Wait for the Gradle sync process to download dependencies.
-Make sure your JDK version in Android Studio settings is set to JDK 17.
-Deploy:
-Connect an Android device or start an Emulator.
-Click the green Run button to install the app.
